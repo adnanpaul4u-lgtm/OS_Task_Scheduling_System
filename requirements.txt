@@ -3,4 +3,3 @@ streamlit
 pandas
 numpy
 matplotlib
-git add requirements.txt
